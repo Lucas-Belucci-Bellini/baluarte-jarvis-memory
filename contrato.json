@@ -1,0 +1,37 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-jarvis-memory",
+  "titulo": "J.A.R.V.I.S. — memória",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Memória, histórico, recall e contexto persistente do agente.",
+  "onda": 5,
+  "prioridade": "P2",
+  "rotas": [
+    "/memoria",
+    "/cerebro"
+  ],
+  "eventos": {
+    "emite": [],
+    "consome": [
+      "route:change"
+    ]
+  },
+  "dependencias": [
+    "baluarte-jarvis-core",
+    "baluarte-data"
+  ],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 13
+  }
+}
